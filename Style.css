@@ -1,0 +1,62 @@
+/* Body and General Styles are the same */
+body {
+    font-family: 'Georgia', serif;
+    background-color: #fff8f8; 
+    color: #3e3e3e;
+    text-align: center;
+    padding: 0;
+    margin: 0;
+}
+/* Header Styling (Same as before) */
+.header-section {
+    padding: 60px 20px;
+    background-color: #a04051; 
+    color: white;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+}
+
+.header-section h1 {
+    font-size: 3em;
+    margin-bottom: 5px;
+    letter-spacing: 2px;
+}
+
+/* POORNIMA KE LIYE SPECIAL DESIGN */
+.elegant-name {
+    display: block; /* Naam ko agli line mein le jaayega */
+    font-family: 'Brush Script MT', cursive; /* Agar system mein ho to handwriting font */
+    font-size: 1.5em; /* Thoda bada size */
+    color: #ffd700; /* Gold color */
+    text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.5); /* Shadow */
+    margin-top: 10px;
+}
+
+/* --- TEDDY BEAR & Other Sections (Same as before) --- */
+
+.teddy-container {
+    display: flex;
+    justify-content: center;
+    gap: 50px;
+    margin-top: 30px;
+}
+
+.teddy {
+    font-size: 3em; 
+    animation: bounce 2s infinite alternate; 
+}
+/* Teddy colors, holding-name styles, gift-box animations are the same */
+/* ... (Rest of the CSS code is the same as the previous response) ... */
+
+/* Secret Message Styling */
+#secret-text {
+    font-size: 1.3em;
+    font-style: italic;
+    padding: 30px;
+    border: 1px solid #d4a9a9;
+    margin: 20px auto;
+    max-width: 700px;
+    background-color: white;
+    /* Japanese Text ko accha dikhane ke liye */
+    font-weight: bold; 
+}
+/* ... (Rest of the CSS code is the same) ... */
